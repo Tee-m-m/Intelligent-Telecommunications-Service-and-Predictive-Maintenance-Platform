@@ -1,0 +1,30 @@
+# Secrets
+.env
+*.env.local
+
+# Node (backend, web-admin, web-customer)
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# Python (ml)
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Flutter (mobile)
+.dart_tool/
+mobile/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# The trained AI models are commited
+ml/data/real/
+
+#OS / editor 
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,23 @@
+{
+  "baseline_mean_by_fault_type": {
+    "MAE": 37.53,
+    "RMSE": 54.08,
+    "R2": 0.481
+  },
+  "ridge": {
+    "MAE": 28.97,
+    "RMSE": 41.15,
+    "R2": 0.699
+  },
+  "random_forest": {
+    "MAE": 31.65,
+    "RMSE": 45.43,
+    "R2": 0.633
+  },
+  "gradient_boosting": {
+    "MAE": 30.06,
+    "RMSE": 42.82,
+    "R2": 0.674
+  },
+  "best_model": "ridge"
+}
